@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ansh Dhiman — AI/ML Engineer & Data Analyst</title>
+<meta name="description" content="Ansh Dhiman — B.Tech CSE (AI & ML) student building computer-vision, data, and analytics projects.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Ansh Dhiman — AI/ML Engineer & Data Analyst">
+<meta property="og:description" content="Projects in computer vision, predictive modeling, and data analytics — plus music, gardening, and everything in between.">
+<meta property="og:type" content="website">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Your Name",
+  "jobTitle": "AI/ML Engineer & Data Analyst",
+  "alumniOf": "ABES Engineering College",
+  "url": "https://example.com"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader">
+  <div class="loader__mark">&lt;YN/&gt;</div>
+  <div class="loader__bar"><span></span></div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" id="cursor-dot"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Home">
+    <span class="nav__logo-mark">&lt;YN/&gt;</span>
+  </a>
+
+  <nav class="nav__links" id="nav-links">
+    <a href="#ABOUT" class="nav__link" data-nav>ABOUT</a>
+    <a href="#skills" class="nav__link" data-nav>SKILLS</a>
+    <a href="#stack" class="nav__link" data-nav>STACK</a>
+    <a href="#experience" class="nav__link" data-nav>EXPERIENCE</a>
+    <a href="#projects" class="nav__link" data-nav>PROJECTS</a>
+    <a href="#contact" class="nav__link" data-nav>CONTACT</a>
+  </nav>
+
+  <div class="nav__right">
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark mode">
+      <span class="theme-toggle__track"><span class="theme-toggle__thumb"></span></span>
+    </button>
+    <a href="#contact" class="nav__cta">say hello</a>
+    <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#ABOUT" data-nav>ABOUT</a>
+  <a href="#SKILLS" data-nav>skills</a>
+  <a href="#STACK" data-nav>stack</a>
+  <a href="#EXPERIENCE" data-nav>experience</a>
+  <a href="#PROJECTS" data-nav>projects</a>
+  <a href="#CONTACT" data-nav>contact</a>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="particles" class="hero__canvas"></canvas>
+    <div class="hero__gradient" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <p class="eyebrow reveal">portfolio — v5.0.0 <span class="cursor-blink" aria-hidden="true"></span></p>
+      <h1 class="hero__title reveal">
+        I build <span class="typewriter" id="typewriter"></span><span class="dot">.</span>
+      </h1>
+      <p class="hero__sub reveal">
+        Ansh Dhiman — B.Tech CSE (AI &amp; ML) student at ABES Engineering College,
+        working across computer vision, predictive modeling, and data analytics.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#projects" class="btn btn--primary">view projects</a>
+        <a href="#contact" class="btn btn--ghost">get in touch</a>
+      </div>
+    </div>
+
+    <div class="hero__status reveal" aria-hidden="true">
+      <span class="status-dot"></span>
+      <span>model training · open to work</span>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="about__grid">
+      <div class="section-head reveal">
+        <p class="eyebrow">about</p>
+        <h2>How I got here</h2>
+      </div>
+      <div class="about__content reveal">
+        <p>
+          I'm a B.Tech Computer Science (AI &amp; ML) student at ABES Engineering
+          College, spending most of my time somewhere between computer vision,
+          predictive modeling, and cleaning up messy datasets. I like problems
+          with a clear before-and-after — a model that catches something a
+          human would miss, a dashboard that finally answers the question
+          someone's been asking for months.
+        </p>
+        <p>
+          Alongside coursework, I've trained other students as a Programming
+          Trainer at ICS, and picked up a
+          few cybersecurity certifications along the way. Outside of all that:
+          music, a small terrace garden, and a running list of side projects
+          that mostly start with "wait, could I build that?"
+        </p>
+
+        <div class="about__mini-timeline">
+          <div class="mini-item">
+            <span class="mini-item__dot"></span>
+            <div>
+              <p class="mini-item__title">B.Tech, CSE (AI &amp; ML)</p>
+              <p class="mini-item__sub">ABES Engineering College</p>
+            </div>
+          </div>
+          <div class="mini-item">
+            <span class="mini-item__dot"></span>
+            <div>
+              <p class="mini-item__title">Programming Trainer</p>
+              <p class="mini-item__sub">Institue Of Computer Studies</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS (circular) ============ -->
+  <section class="skills" id="skills">
+    <div class="section-head reveal">
+      <p class="eyebrow">skills</p>
+      <h2>What I work with</h2>
+    </div>
+
+    <div class="skills__rings">
+      <div class="ring-card reveal">
+        <svg class="ring" viewBox="0 0 120 120">
+          <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+          <circle class="ring__fill" cx="60" cy="60" r="52" data-pct="88"></circle>
+        </svg>
+        <span class="ring__pct">88%</span>
+        <p class="ring__label">Data Analytics</p>
+      </div>
+
+      <div class="ring-card reveal">
+        <svg class="ring" viewBox="0 0 120 120">
+          <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+          <circle class="ring__fill" cx="60" cy="60" r="52" data-pct="90"></circle>
+        </svg>
+        <span class="ring__pct">90%</span>
+        <p class="ring__label">AI / ML</p>
+      </div>
+
+      <div class="ring-card reveal">
+        <svg class="ring" viewBox="0 0 120 120">
+          <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+          <circle class="ring__fill" cx="60" cy="60" r="52" data-pct="90"></circle>
+        </svg>
+        <span class="ring__pct">90%</span>
+        <p class="ring__label">Git</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECH STACK (3D tilt cards) ============ -->
+  <section class="stack" id="stack">
+    <div class="section-head reveal">
+      <p class="eyebrow">tech stack</p>
+      <h2>Tools I reach for</h2>
+    </div>
+
+    <div class="stack__grid">
+      <div class="tilt-card reveal" data-tilt><div class="tilt-card__inner"><span>Python</span></div></div>
+      <div class="tilt-card reveal" data-tilt><div class="tilt-card__inner"><span>Java</span></div></div>
+      <div class="tilt-card reveal" data-tilt><div class="tilt-card__inner"><span>C++</span></div></div>
+      <div class="tilt-card reveal" data-tilt><div class="tilt-card__inner"><span>TensorFlow</span></div></div>
+      <div class="tilt-card reveal" data-tilt><div class="tilt-card__inner"><span>Git</span></div></div>
+      <div class="tilt-card reveal" data-tilt><div class="tilt-card__inner"><span>Linux</span></div></div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE TIMELINE ============ -->
+  <section class="changelog" id="experience">
+    <div class="section-head reveal">
+      <p class="eyebrow">experience</p>
+      <h2>Where I've spent my time</h2>
+    </div>
+
+    <div class="changelog__list">
+      <div class="entry reveal">
+        <div class="entry__version">
+          <span>now</span>
+          <span class="entry__date">2023 — 2024</span>
+        </div>
+        <div class="entry__body">
+          <h3>Programming Trainer <span class="entry__at">@ ICS</span></h3>
+          <ul>
+            <li>Teach programming fundamentals to students starting out in CS.</li>
+            <li>Design exercises and projects that build real problem-solving skill, not just syntax.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry reveal">
+        <div class="entry__version">
+          <span>founded</span>
+          <span class="entry__date">2023 — present</span>
+        </div>
+        <div class="entry__body">
+          <h3>Founder <span class="entry__at">@ Kalakrit Music Club</span></h3>
+          <ul>
+            <li>Started and run a music club — organizing performances, rehearsals, and events.</li>
+            <li>Balance running a club with a full CS/AI course load.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry reveal">
+        <div class="entry__version">
+          <span>ongoing</span>
+          <span class="entry__date">2022 — present</span>
+        </div>
+        <div class="entry__body">
+          <h3>AI / ML Projects <span class="entry__at">@ ABES Engineering College</span></h3>
+          <ul>
+            <li>Built Road Guardian — a YOLO-based pothole detection system.</li>
+            <li>Built a Heat Prediction AI model for a hackathon.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="work" id="projects">
+    <div class="section-head reveal">
+      <p class="eyebrow">projects</p>
+      <h2>Things I've built</h2>
+    </div>
+
+    <div class="work__list">
+      <article class="project reveal">
+        <div class="project__media" style="--tint: 210">
+          <img src="road.jpeg" alt="Road Guardian — YOLO Pothole Detection" class="project__img" loading="lazy">
+          <span class="project__tag">01</span>
+        </div>
+        <div class="project__body">
+          <h3>Road Guardian — YOLO Pothole Detection</h3>
+          <p class="project__stack">Python · YOLO · OpenCV · TensorFlow</p>
+          <p class="project__desc">
+            A computer-vision system that detects potholes from road footage
+            in real time, aimed at helping municipal teams prioritize repairs
+            before they become hazards.
+          </p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__media" style="--tint: 30">
+          <img src="heat.jpeg" alt="Heat Prediction AI" class="project__img" loading="lazy">
+          <span class="project__tag">02</span>
+        </div>
+        <div class="project__body">
+          <h3>Heat Prediction AI</h3>
+          <p class="project__stack">Python · Pandas · Scikit-learn · Statistics</p>
+          <p class="project__desc">
+            A predictive model built during a hackathon to forecast heat-related
+            risk from historical weather and environmental data.
+          </p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__media" style="--tint: 150">
+          <img src="dash.jpeg" alt="Data Analytics Dashboard" class="project__img" loading="lazy">
+          <span class="project__tag">03</span>
+        </div>
+        <div class="project__body">
+          <h3>Data Analytics Dashboard</h3>
+          <p class="project__stack">Power BI · Advanced SQL · Python</p>
+          <p class="project__desc">
+            An interactive dashboard turning raw datasets into decision-ready
+            visuals — replace with your real dataset and metrics.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section class="certs" id="Certifications">
+    <div class="section-head reveal">
+      <p class="eyebrow">Certifications</p>
+      <h2>Certificates &amp; credentials</h2>
+    </div>
+    <div class="certs__grid">
+      <div class="cert-card reveal"><div class="cert-card__icon">🤖</div><p class="cert-card__title">Machine Learning</p><p class="cert-card__issuer">Replace with issuer</p></div>
+      <div class="cert-card reveal"><div class="cert-card__icon">📊</div><p class="cert-card__title">Data Analytics</p><p class="cert-card__issuer">Replace with issuer</p></div>
+      <div class="cert-card reveal"><div class="cert-card__icon">📈</div><p class="cert-card__title">Exploratory Data Analysis</p><p class="cert-card__issuer">NASSCOM</p></div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="education" id="education">
+    <div class="section-head reveal">
+      <p class="eyebrow">education</p>
+      <h2>Academic background</h2>
+    </div>
+    <div class="edu-card reveal">
+      <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+      <p class="edu-card__meta">ABES Engineering College · Expected graduation year</p>
+      <p class="edu-card__desc">
+        Coursework spanning machine learning, data structures, statistics, and
+        cybersecurity fundamentals, alongside hands-on AI/ML projects.
+      </p>
+    </div>
+  </section>
+  
+  <section class="education" id="education-diploma">
+    <div class="edu-card reveal">
+      <h3>Diploma in Computer Science &amp; Engineering</h3>
+      <p class="edu-card__meta">Govt. Polytechnic Saharanpur · 2021-2025 </p>
+      <p class="edu-card__desc">
+        Coursework spanning machine learning, data structures, statistics, and
+        cybersecurity fundamentals, alongside hands-on AI/ML projects.
+      </p>
+    </div>
+  </section>
+
+
+  <section class="education" id="education-highschool">
+    <div class="edu-card reveal">
+      <h3>High School</h3>
+      <p class="edu-card__meta">Saraswati Vihar Sen. Sec. School · 2021 </p>
+      <p class="edu-card__desc">
+        Coursework spanning machine learning, data structures, statistics, and
+        cybersecurity fundamentals, alongside hands-on AI/ML projects.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head reveal">
+      <p class="eyebrow">testimonials</p>
+      <h2>What people say</h2>
+    </div>
+    <div class="carousel reveal">
+      <div class="carousel__track" id="carousel-track">
+        <div class="testimonial">
+          <p class="testimonial__quote">Replace this with a real quote from a mentor, teammate, or student you've trained.</p>
+          <p class="testimonial__author">— Name, Role</p>
+        </div>
+        <div class="testimonial">
+          <p class="testimonial__quote">A second testimonial slot — from a club member, professor, or hackathon teammate.</p>
+          <p class="testimonial__author">— Name, Role</p>
+        </div>
+        <div class="testimonial">
+          <p class="testimonial__quote">A third testimonial slot — keep these short and specific for the most impact.</p>
+          <p class="testimonial__author">— Name, Role</p>
+        </div>
+      </div>
+      <div class="carousel__dots" id="carousel-dots"></div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section class="achievements" id="achievements">
+    <div class="section-head reveal">
+      <p class="eyebrow">achievements</p>
+      <h2>By the numbers</h2>
+    </div>
+    <div class="counters">
+      <div class="counter reveal"><span class="counter__num" data-target="4">0</span><p>AI/ML & Data Analytics projects</p></div>
+      <div class="counter reveal"><span class="counter__num" data-target="100">0</span><p>students trained</p></div>
+      <div class="counter reveal"><span class="counter__num" data-target="3">0</span><p>certifications</p></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="section-head reveal">
+      <p class="eyebrow">contact</p>
+      <h2>Let's build something.</h2>
+      <p class="contact__sub">
+        Open to internships, freelance work, and collaborations. Send a message, or reach me directly — either way it lands in my inbox.
+      </p>
+    </div>
+
+    <div class="contact__layout contact__layout--simple reveal">
+      <div class="contact__aside">
+        <a href="mailto:anshdhiman8900@gmail.com" class="contact__email">anshdhiman8900@gmail.com</a>
+        <a href="tel:+91-8630970431" class="contact__email">+91-8630970431</a>
+        <div class="contact__socials">
+          <a href="https://www.instagram.com/ansh_dhiman_31/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/in/ansh-dhiman-63b59025a/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <svg class="footer__wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+    <path id="wave-path" d="M0,30 C300,60 900,0 1200,30 L1200,60 L0,60 Z"></path>
+  </svg>
+  <div class="footer__row">
+    <span>© <span id="year"></span> Ansh Dhiman</span>
+    <span>built with html, css &amp; js</span>
+  </div>
+</footer>
+
+<!-- ============ COMMAND TERMINAL ============ -->
+<button class="terminal-toggle" id="terminal-toggle" aria-label="Open command terminal">&gt;_</button>
+<div class="terminal" id="terminal">
+  <div class="terminal__header">
+    <span>guest@portfolio:~</span>
+    <button id="terminal-close" aria-label="Close terminal">×</button>
+  </div>
+  <div class="terminal__body" id="terminal-body">
+    <p>Type <span class="t-accent">help</span> to see available commands.</p>
+  </div>
+  <div class="terminal__input-row">
+    <span>&gt;</span>
+    <input type="text" id="terminal-input" autocomplete="off" spellcheck="false">
+  </div>
+</div>
+
+<!-- ============ KONAMI EASTER EGG ============ -->
+<div class="konami-overlay" id="konami-overlay">
+  <p>🎉 easter egg unlocked — you found the Konami code.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
